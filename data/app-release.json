@@ -1,0 +1,7 @@
+{
+  "versionCode": 9,
+  "versionName": "1.0.8",
+  "apkUrl": "https://73radio.cn/data/73radio-app-v1.0.8.apk",
+  "size": "2.1",
+  "notes": "新增：网站「📱 安卓客户端」下载页（APK 直链+扫码），方便分享给朋友；修复：PWA 独立窗口里省份搜索与资讯外链点击不跳转。"
+}

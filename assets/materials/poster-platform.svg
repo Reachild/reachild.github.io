@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1272" viewBox="0 0 900 1272">
+  <defs>
+    <linearGradient id="p1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/><stop offset=".5" stop-color="#132a4a"/><stop offset="1" stop-color="#0a3a4a"/>
+    </linearGradient>
+    <radialGradient id="pg"><stop offset="0" stop-color="#38b6ff" stop-opacity=".4"/><stop offset="1" stop-color="#38b6ff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="900" height="1272" fill="url(#p1)"/>
+  <circle cx="700" cy="300" r="330" fill="url(#pg)"/>
+  <path d="M662.6,319.1 A42,42 0 0 1 741.5,293.4" fill="none" stroke="#38b6ff" stroke-width="3" opacity="0.62"/><path d="M625.2,338.1 A84,84 0 0 1 783.0,286.9" fill="none" stroke="#38b6ff" stroke-width="3" opacity="0.54"/><path d="M587.7,357.2 A126,126 0 0 1 824.4,280.3" fill="none" stroke="#38b6ff" stroke-width="3" opacity="0.46"/><path d="M550.3,376.3 A168,168 0 0 1 865.9,273.7" fill="none" stroke="#38b6ff" stroke-width="3" opacity="0.38"/><path d="M512.9,395.3 A210,210 0 0 1 907.4,267.1" fill="none" stroke="#38b6ff" stroke-width="3" opacity="0.30"/><path d="M475.5,414.4 A252,252 0 0 1 948.9,260.6" fill="none" stroke="#38b6ff" stroke-width="3" opacity="0.22"/><path d="M438.0,433.5 A294,294 0 0 1 990.4,254.0" fill="none" stroke="#38b6ff" stroke-width="3" opacity="0.14"/>
+  <circle cx="700" cy="300" r="12" fill="#9fe8ff"/>
+  <rect x="70" y="120" width="6" height="150" fill="#38b6ff"/>
+  <text x="98" y="170" font-family="Arial" font-size="26" fill="#7fd0ff" letter-spacing="10">AMATEUR RADIO</text>
+  <text x="96" y="248" font-family="Arial Black,Arial" font-size="72" font-weight="900" fill="#ffffff">一台设备</text>
+  <text x="96" y="330" font-family="Arial Black,Arial" font-size="72" font-weight="900" fill="#38b6ff">一个平台</text>
+  <text x="96" y="412" font-family="Arial Black,Arial" font-size="72" font-weight="900" fill="#ffffff">搞定所有</text>
+  <text x="96" y="494" font-family="Arial Black,Arial" font-size="72" font-weight="900" fill="#2ee6a8">HAM 问题</text>
+  <line x1="96" y1="540" x2="420" y2="540" stroke="#38b6ff" stroke-width="3"/>
+  <text x="96" y="594" font-family="Arial" font-size="27" fill="#9db1c5">考证刷题 · 百科知识 · 在线工具 · 实操教程</text>
+  <text x="96" y="638" font-family="Arial" font-size="27" fill="#9db1c5">卫星守听 · 故障排查 · 合规自查 · 资源下载</text>
+  <g transform="translate(70,720)">
+    <rect width="760" height="300" rx="18" fill="rgba(20,31,51,.72)" stroke="#38b6ff" stroke-opacity=".35"/>
+    <text x="40" y="66" font-family="Arial" font-size="28" font-weight="700" fill="#8fd6ff">八 大 模 块</text>
+    <g transform="translate(40,112)">
+        <circle cx="14" cy="14" r="14" fill="#38b6ff" opacity=".16"/>
+        <circle cx="14" cy="14" r="14" fill="none" stroke="#38b6ff" stroke-width="1.6" opacity=".7"/>
+        <text x="14" y="21" text-anchor="middle" font-family="Arial" font-size="16" font-weight="900" fill="#38b6ff">1</text>
+        <text x="38" y="22" font-family="Arial" font-size="25" fill="#eef3fa">入门考证</text>
+      </g><g transform="translate(290,112)">
+        <circle cx="14" cy="14" r="14" fill="#38b6ff" opacity=".16"/>
+        <circle cx="14" cy="14" r="14" fill="none" stroke="#38b6ff" stroke-width="1.6" opacity=".7"/>
+        <text x="14" y="21" text-anchor="middle" font-family="Arial" font-size="16" font-weight="900" fill="#38b6ff">2</text>
+        <text x="38" y="22" font-family="Arial" font-size="25" fill="#eef3fa">百科知识</text>
+      </g><g transform="translate(540,112)">
+        <circle cx="14" cy="14" r="14" fill="#38b6ff" opacity=".16"/>
+        <circle cx="14" cy="14" r="14" fill="none" stroke="#38b6ff" stroke-width="1.6" opacity=".7"/>
+        <text x="14" y="21" text-anchor="middle" font-family="Arial" font-size="16" font-weight="900" fill="#38b6ff">3</text>
+        <text x="38" y="22" font-family="Arial" font-size="25" fill="#eef3fa">在线工具</text>
+      </g><g transform="translate(40,174)">
+        <circle cx="14" cy="14" r="14" fill="#2ee6a8" opacity=".16"/>
+        <circle cx="14" cy="14" r="14" fill="none" stroke="#2ee6a8" stroke-width="1.6" opacity=".7"/>
+        <text x="14" y="21" text-anchor="middle" font-family="Arial" font-size="16" font-weight="900" fill="#2ee6a8">4</text>
+        <text x="38" y="22" font-family="Arial" font-size="25" fill="#eef3fa">实操教程</text>
+      </g><g transform="translate(290,174)">
+        <circle cx="14" cy="14" r="14" fill="#2ee6a8" opacity=".16"/>
+        <circle cx="14" cy="14" r="14" fill="none" stroke="#2ee6a8" stroke-width="1.6" opacity=".7"/>
+        <text x="14" y="21" text-anchor="middle" font-family="Arial" font-size="16" font-weight="900" fill="#2ee6a8">5</text>
+        <text x="38" y="22" font-family="Arial" font-size="25" fill="#eef3fa">卫星专项</text>
+      </g><g transform="translate(540,174)">
+        <circle cx="14" cy="14" r="14" fill="#2ee6a8" opacity=".16"/>
+        <circle cx="14" cy="14" r="14" fill="none" stroke="#2ee6a8" stroke-width="1.6" opacity=".7"/>
+        <text x="14" y="21" text-anchor="middle" font-family="Arial" font-size="16" font-weight="900" fill="#2ee6a8">6</text>
+        <text x="38" y="22" font-family="Arial" font-size="25" fill="#eef3fa">故障排查</text>
+      </g><g transform="translate(40,236)">
+        <circle cx="14" cy="14" r="14" fill="#b8a4ff" opacity=".16"/>
+        <circle cx="14" cy="14" r="14" fill="none" stroke="#b8a4ff" stroke-width="1.6" opacity=".7"/>
+        <text x="14" y="21" text-anchor="middle" font-family="Arial" font-size="16" font-weight="900" fill="#b8a4ff">7</text>
+        <text x="38" y="22" font-family="Arial" font-size="25" fill="#eef3fa">资源中心</text>
+      </g><g transform="translate(290,236)">
+        <circle cx="14" cy="14" r="14" fill="#b8a4ff" opacity=".16"/>
+        <circle cx="14" cy="14" r="14" fill="none" stroke="#b8a4ff" stroke-width="1.6" opacity=".7"/>
+        <text x="14" y="21" text-anchor="middle" font-family="Arial" font-size="16" font-weight="900" fill="#b8a4ff">8</text>
+        <text x="38" y="22" font-family="Arial" font-size="25" fill="#eef3fa">合规专区</text>
+      </g><g transform="translate(540,236)">
+        <circle cx="14" cy="14" r="14" fill="#b8a4ff" opacity=".16"/>
+        <circle cx="14" cy="14" r="14" fill="none" stroke="#b8a4ff" stroke-width="1.6" opacity=".7"/>
+        <text x="14" y="21" text-anchor="middle" font-family="Arial" font-size="16" font-weight="900" fill="#b8a4ff">9</text>
+        <text x="38" y="22" font-family="Arial" font-size="25" fill="#eef3fa">社群互助</text>
+      </g>
+  </g>
+  <text x="96" y="1120" font-family="Arial Black,Arial" font-size="52" font-weight="900" fill="#ffffff">电波驿站</text>
+  <text x="100" y="1168" font-family="Arial" font-size="24" fill="#7fd0ff">国内首个全自助 · 无门槛 · 全覆盖 业余无线电综合平台</text>
+  <text x="100" y="1210" font-family="Arial" font-size="22" fill="#5b7898">全站免费 · 无广告 · 无付费门槛</text>
+  <g transform="translate(740,1120) scale(1.1)" stroke="#38b6ff" stroke-width="2.5" fill="none" opacity=".75">
+    <line x1="-70" y1="0" x2="70" y2="0"/><line x1="-60" y1="-23" x2="-60" y2="23"/><line x1="-40" y1="-20" x2="-40" y2="20"/><line x1="-12" y1="-22" x2="-12" y2="22"/><line x1="22" y1="-17" x2="22" y2="17"/><line x1="48" y1="-15" x2="48" y2="15"/></g>
+  </svg>

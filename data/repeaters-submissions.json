@@ -1,0 +1,18 @@
+{
+ "items": [
+  {
+   "id": "smwqpz2lc",
+   "prov": "四川",
+   "region": "四川，成都",
+   "call": "BR8TEST",
+   "f1": 439.1,
+   "f2": 434.1,
+   "mode": "CTCSS：88.5Hz，模拟",
+   "note": "市区中继",
+   "by": "BH1ABC",
+   "status": "approved",
+   "ts": 1795199118084,
+   "reviewedAt": 1795199218084
+  }
+ ]
+}

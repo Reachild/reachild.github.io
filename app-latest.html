@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>73Radio 最新版下载</title>
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
+       font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+       background:#0b1220;color:#e8edf7;text-align:center;padding:24px;box-sizing:border-box}
+  .box{max-width:420px}
+  img{width:84px;height:84px;border-radius:20px;box-shadow:0 8px 28px rgba(56,182,255,.3)}
+  h1{font-size:20px;margin:18px 0 10px}
+  p{color:#8aa2bd;font-size:14px;line-height:1.7;margin:0 0 22px}
+  a{display:inline-block;padding:12px 28px;border-radius:12px;text-decoration:none;font-size:15px;font-weight:600;
+    background:linear-gradient(135deg,#2ee6a8,#38b6ff);color:#04121f}
+  .spin{display:inline-block;width:14px;height:14px;border:2px solid rgba(255,255,255,.25);
+    border-top-color:#2ee6a8;border-radius:50%;animation:r .8s linear infinite;vertical-align:-2px;margin-right:6px}
+  @keyframes r{to{transform:rotate(360deg)}}
+</style>
+</head>
+<body>
+<div class="box">
+  <img src="/assets/icon-192.png?v=104" alt="73Radio">
+  <h1>73Radio 安卓客户端</h1>
+  <p id="msg"><span class="spin"></span>正在前往最新版下载…</p>
+  <a id="go" href="#" style="display:none">⬇️ 点此手动下载</a>
+</div>
+<script>
+(function () {
+  var FALLBACK = "https://73radio.cn/data/73radio-app-v1.0.8.apk";
+  var msg = document.getElementById("msg"), go = document.getElementById("go");
+  // 镜像站下把主站 APK 地址换成本站同源地址，主站不可用时镜像仍能独立下载
+  function localizeUrl(url) {
+    try {
+      var u = new URL(url, location.href);
+      if (u.hostname && u.hostname !== location.hostname) return location.origin + u.pathname + u.search;
+    } catch (e) {}
+    return url;
+  }
+  fetch("/data/app-release.json", { cache: "no-store" })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      var url = localizeUrl((d && d.apkUrl) || FALLBACK);
+      go.href = url;
+      if (d && d.versionName) msg.textContent = "正在打开 v" + d.versionName + "（约 " + (d.size || "2.1") + " MB）…";
+      location.replace(url);
+    })
+    .catch(function () {
+      go.href = localizeUrl(FALLBACK);
+      msg.textContent = "自动跳转失败，请点击下方按钮下载";
+      go.style.display = "inline-block";
+    });
+  /* 3 秒还没跳走就显示手动按钮，避免用户卡住 */
+  setTimeout(function () { go.style.display = "inline-block"; }, 3000);
+})();
+</script>
+</body>
+</html>

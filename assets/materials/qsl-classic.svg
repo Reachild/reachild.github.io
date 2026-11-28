@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="704" viewBox="0 0 1120 704">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d2b4e"/><stop offset=".55" stop-color="#123a66"/><stop offset="1" stop-color="#0a5c72"/>
+    </linearGradient>
+    <linearGradient id="ln" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38b6ff"/><stop offset="1" stop-color="#2ee6a8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1120" height="704" fill="url(#bg)"/>
+  <path d="M943.3,163.6 A30,30 0 0 1 999.6,145.3" fill="none" stroke="#7fd0ff" stroke-width="3" opacity="0.62"/><path d="M916.5,177.2 A60,60 0 0 1 1029.3,140.6" fill="none" stroke="#7fd0ff" stroke-width="3" opacity="0.54"/><path d="M889.8,190.9 A90,90 0 0 1 1058.9,135.9" fill="none" stroke="#7fd0ff" stroke-width="3" opacity="0.46"/><path d="M863.1,204.5 A120,120 0 0 1 1088.5,131.2" fill="none" stroke="#7fd0ff" stroke-width="3" opacity="0.38"/><path d="M836.3,218.1 A150,150 0 0 1 1118.2,126.5" fill="none" stroke="#7fd0ff" stroke-width="3" opacity="0.30"/>
+  <circle cx="970" cy="150" r="9" fill="#9fe8ff"/>
+  <rect x="0" y="0" width="8" height="704" fill="url(#ln)"/>
+  <text x="56" y="112" font-family="Arial Black,Arial" font-size="86" font-weight="900" fill="#ffffff" letter-spacing="2">BG0XXX</text>
+  <text x="58" y="156" font-family="Arial" font-size="24" fill="#9fd4ff" letter-spacing="6">QSL CARD · 业余无线电通联确认卡</text>
+  <line x1="56" y1="184" x2="600" y2="184" stroke="#38b6ff" stroke-width="2" opacity=".5"/>
+  <text x="56" y="248" font-family="Arial" font-size="30" fill="#9fd4ff">TO</text>
+  <text x="120" y="252" font-family="Arial Black,Arial" font-size="54" font-weight="900" fill="#ffffff">BH1YYY</text>
+  <g font-family="Arial" font-size="22" fill="#9fd4ff">
+    <text x="56" y="330">DATE</text><text x="56" y="404">QTH</text><text x="56" y="478">OPER</text>
+    <text x="560" y="330">FREQ / MODE</text><text x="560" y="404">RST</text><text x="560" y="478">REMARK</text>
+  </g>
+  <g font-family="Arial" font-size="30" font-weight="700" fill="#ffffff">
+    <text x="170" y="332">2026-11-22</text><text x="170" y="406">广州市</text><text x="170" y="480">张三</text>
+    <text x="760" y="332">438.500 / FM</text><text x="760" y="406">59</text><text x="760" y="480">Thanks for QSO</text>
+  </g>
+  <g stroke="#ffffff" stroke-opacity=".28" stroke-width="1.5">
+    <line x1="56" y1="348" x2="520" y2="348"/><line x1="56" y1="422" x2="520" y2="422"/><line x1="56" y1="496" x2="520" y2="496"/>
+    <line x1="560" y1="348" x2="1064" y2="348"/><line x1="560" y1="422" x2="1064" y2="422"/><line x1="560" y1="496" x2="1064" y2="496"/>
+  </g>
+  <text x="560" y="600" font-family="Arial" font-size="40" font-weight="900" fill="#2ee6a8">73!</text>
+  <text x="640" y="600" font-family="Arial" font-size="20" fill="#9fd4ff">Best regards from Guangzhou</text>
+  <text x="56" y="640" font-family="Arial" font-size="18" fill="#7fa8c8">业余无线电 · 73 de BG0XXX · EMail: ham@example.com</text>
+  <rect x="12" y="12" width="1096" height="680" fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width="3" rx="6"/>
+  </svg>

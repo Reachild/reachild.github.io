@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="704" viewBox="0 0 1120 704">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f5f7fa"/><stop offset="1" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1120" height="704" fill="url(#bg3)"/>
+  <rect x="0" y="0" width="1120" height="14" fill="#e63946"/>
+  <rect x="0" y="14" width="1120" height="8" fill="#1d3557"/>
+  <g transform="translate(880,150) scale(1.6)" stroke="#1d3557" stroke-width="2.5" fill="none" opacity=".75">
+    <line x1="-70" y1="0" x2="70" y2="0"/><line x1="-60" y1="-23" x2="-60" y2="23"/><line x1="-40" y1="-20" x2="-40" y2="20"/><line x1="-12" y1="-22" x2="-12" y2="22"/><line x1="22" y1="-17" x2="22" y2="17"/><line x1="48" y1="-15" x2="48" y2="15"/></g>
+  <g font-family="Arial">
+    <text x="60" y="120" font-size="20" fill="#e63946" letter-spacing="6" font-weight="700">AMATEUR RADIO · QSL</text>
+    <text x="58" y="206" font-family="Georgia,serif" font-size="74" font-weight="700" fill="#1d3557">BA4TEE</text>
+    <text x="60" y="244" font-size="21" fill="#5b6b7c">短波通联确认卡 · HF DX Confirmation</text>
+    <rect x="60" y="270" width="1000" height="2" fill="#1d3557"/>
+    <g font-size="18" fill="#5b6b7c">
+      <text x="60" y="320">To</text><text x="300" y="320">Date / Time UTC</text><text x="580" y="320">Band</text><text x="720" y="320">Mode</text><text x="860" y="320">RST</text>
+    </g>
+    <g font-size="26" font-weight="700" fill="#1d3557">
+      <text x="60" y="356">VK2GR</text><text x="300" y="356">2026-11-20 12:35</text><text x="580" y="356">14MHz</text><text x="720" y="356">SSB</text><text x="860" y="356">59</text>
+    </g>
+    <rect x="60" y="372" width="1000" height="2" fill="#1d3557" opacity=".35"/>
+    <text x="60" y="430" font-size="18" fill="#5b6b7c">Rig / Antenna</text>
+    <text x="60" y="466" font-size="24" fill="#1d3557">IC-7300 / Dipole 40m</text>
+    <text x="580" y="430" font-size="18" fill="#5b6b7c">Remark</text>
+    <text x="580" y="466" font-size="24" fill="#1d3557">Nice signal from Sydney! 73</text>
+    <rect x="60" y="500" width="1000" height="2" fill="#1d3557" opacity=".35"/>
+    <text x="60" y="600" font-family="Georgia,serif" font-size="46" font-weight="700" fill="#e63946">73</text>
+    <text x="130" y="600" font-size="19" fill="#5b6b7c">Best DX de BA4TEE · Guangzhou, China · Grid OL63</text>
+  </g>
+  <rect x="10" y="34" width="1100" height="660" fill="none" stroke="#1d3557" stroke-width="2"/>
+  </svg>
